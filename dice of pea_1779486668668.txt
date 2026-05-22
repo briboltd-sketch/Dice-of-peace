@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head> <title>Dice of Peace</title> <meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> <style> body { margin: 0; 
+height: 100vh; display: flex; justify-content: center; align-items: center; 
+text-align: center; font-family: Arial, sans-serif; background: 
+linear-gradient(135deg, #4facfe, #00f2fe); color: white; }
+ #dice { font-size: 26px; padding: 30px; border-radius: 20px; background: 
+rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+ .roll { transform: rotate(10deg) scale(1.1); } </style></head><body 
+onclick="rollDice()">
+<div id="dice">Tap anywhere to roll 🎲</div>
+<script> const messages = [ "❤️ Love everyone", "🤝 Be the first to love", "👂 
+Listen to the other", "🙏 Forgive one another", "💞 Love each other", "🎯 Love 
+the other person" ];
+ function rollDice() { const dice = document.getElementById("dice");
+ dice.classList.add("roll");
+ setTimeout(() => { const random = Math.floor(Math.random() * messages.length);
+ dice.innerText = messages[random]; dice.classList.remove("roll"); }, 200); }
+</script>
+</body></html>
